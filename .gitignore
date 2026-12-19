@@ -1,0 +1,19 @@
+# Keep original articles and local reviews out of version control.
+*.csv
+!precision_at_5_results.csv
+!retrieval_evaluation_details.csv
+*.pdf
+*.zip
+local_results/
+data/
+
+# Local environments and notebook checkpoints
+.ipynb_checkpoints/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+Thumbs.db

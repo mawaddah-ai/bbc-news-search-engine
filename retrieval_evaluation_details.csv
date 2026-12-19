@@ -1,0 +1,26 @@
+Query,Rank,Document ID,Category,Similarity Score,Relevant
+stock market and economy,1,D012,business,0.13306903993890412,1
+stock market and economy,2,D011,business,0.1293868578842449,1
+stock market and economy,3,D025,business,0.10532076015766743,1
+stock market and economy,4,D026,business,0.09077078275129855,1
+stock market and economy,5,D015,business,0.08952120082942029,1
+movies and music awards,1,D071,entertainment,0.16088782452892575,1
+movies and music awards,2,D055,entertainment,0.11789346471608911,1
+movies and music awards,3,D179,tech,0.09627269251806277,0
+movies and music awards,4,D044,entertainment,0.09268670473643903,1
+movies and music awards,5,D078,entertainment,0.08346875287765111,0
+government elections,1,D120,politics,0.1554063822749775,1
+government elections,2,D082,politics,0.12652600140824558,1
+government elections,3,D086,politics,0.10793292665914231,1
+government elections,4,D102,politics,0.10424639297146189,1
+government elections,5,D028,business,0.09808895419554131,1
+football league matches,1,D099,politics,0.12821117315123662,0
+football league matches,2,D124,sport,0.12196287535746789,0
+football league matches,3,D135,sport,0.1128943436978961,0
+football league matches,4,D156,sport,0.1055809062339324,1
+football league matches,5,D154,sport,0.0994714348241517,1
+technology and computer systems,1,D189,tech,0.10655967354930142,1
+technology and computer systems,2,D174,tech,0.10116028128732932,1
+technology and computer systems,3,D200,tech,0.09248411380031149,1
+technology and computer systems,4,D172,tech,0.0799816867859834,1
+technology and computer systems,5,D183,tech,0.06657307006952086,0

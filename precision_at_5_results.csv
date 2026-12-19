@@ -1,0 +1,6 @@
+Query,Retrieved Documents,Relevant Documents,Precision@5,Interpretation
+stock market and economy,5,5,1.00,All five results addressed the stock market or the economy.
+movies and music awards,5,3,0.60,Three results were relevant. The other two focused on digital piracy and theatre awards.
+government elections,5,5,1.00,"All five results were relevant, including a business article at rank five."
+football league matches,5,2,0.40,"Only ranks four and five covered league matches. The first three covered public policy, rugby and national team management."
+technology and computer systems,5,4,0.80,Four results were relevant. The last result focused on a legal dispute.
